@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+.idea/
+.vscode/
+.env
+__pycache__/
+logs/
+old/
+othr/git_cc.py
